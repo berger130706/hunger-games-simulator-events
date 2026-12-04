@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hunger Games Simulator Custom Event Pack",
+  "description": "Schema for user-authored event packs compatible with https://hungergamesimulator.org/custom",
+  "type": "object",
+  "required": ["name", "events"],
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 50,
+      "items": {
+        "type": "object",
+        "required": ["text", "phase", "die"],
+        "additionalProperties": false,
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Narrative text using [Player1], [Player2], [they], [their], or [them] tokens."
+          },
+          "phase": {
+            "type": "string",
+            "enum": ["bloodbath", "day", "night", "feast", "finale"]
+          },
+          "die": {
+            "type": "string",
+            "enum": ["0", "1", "2", "3"],
+            "description": "0 = no one dies, 1 = Player 1 dies, 2 = Player 2 dies, 3 = both die."
+          }
+        }
+      }
+    }
+  }
+}

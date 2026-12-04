@@ -1,0 +1,32 @@
+[
+  {
+    "id": "example_supply_sprint",
+    "message": "%0 dashes across the clearing, snatches a sealed pack, and vanishes into cover.",
+    "fatalities": [],
+    "killers": [],
+    "outcome": "item",
+    "weight": 7,
+    "requirements": [
+      {
+        "playerIndex": 0,
+        "minSpeed": 6
+      }
+    ],
+    "tags": ["feast", "supply"]
+  },
+  {
+    "id": "example_ridge_ambush",
+    "message": "%0 waits above the trail and drops onto %1 before %N1 can raise %G1 weapon.",
+    "fatalities": [1],
+    "killers": [0],
+    "outcome": "kill",
+    "weight": 6,
+    "requirements": [
+      {
+        "playerIndex": 0,
+        "minIntelligence": 5
+      }
+    ],
+    "tags": ["ambush", "kill"]
+  }
+]

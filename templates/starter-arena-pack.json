@@ -1,0 +1,81 @@
+{
+  "name": "Starter Arena Event Pack",
+  "description": "15 custom arena events across Bloodbath, Day, Night, Feast, and Finale ready to import into Hunger Games Simulator.",
+  "events": [
+    {
+      "text": "[Player1] grabs a flare gun from the edge of the cornucopia and disappears into the treeline.",
+      "phase": "bloodbath",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] reach for the same supply crate; [Player1] lands the first strike and leaves [Player2] behind.",
+      "phase": "bloodbath",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] trips a perimeter wire while sprinting away from the supplies and does not get back up.",
+      "phase": "bloodbath",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] maps out patrol routes from a ridge while keeping [their] shelter hidden below.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] shares clean water with [Player2] and agrees to split watch duties until sundown.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] rigs a deadfall snare along the riverbank and catches [Player2] off guard.",
+      "phase": "day",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] climbs a brittle cliffside to scout the valley, loses [their] footing, and falls.",
+      "phase": "day",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] banks [their] campfire under wet leaves so no smoke rises before midnight.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] hears footsteps outside [their] cave and slips away before [Player2] notices [them].",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] ambushes [Player2]'s unguarded camp under cover of fog.",
+      "phase": "night",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] sprints through the clearing at the feast, snatches a medical kit, and vanishes.",
+      "phase": "feast",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] collide over the last ration pack at the feast; neither walks away.",
+      "phase": "feast",
+      "die": "3"
+    },
+    {
+      "text": "[Player1] baits [Player2] toward the decoy table at the feast and takes [them] out cleanly.",
+      "phase": "feast",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] faces [Player2] across the scorched clearing as the arena closes in, neither flinching.",
+      "phase": "finale",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] outmaneuvers [Player2] in the final circle and ends the standoff with one decisive blow.",
+      "phase": "finale",
+      "die": "2"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Cyberpunk Grid Event Pack",
+  "description": "12 sci-fi survival events built for themed Hunger Games Simulator runs.",
+  "events": [
+    {
+      "text": "[Player1] jacks an EMP spike from the central drop pod and scrambles into the neon alleys.",
+      "phase": "bloodbath",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] overloads a supply terminal just as [Player2] reaches for it, taking [Player2] offline.",
+      "phase": "bloodbath",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] spoofs [their] tracker beacon to buy a few quiet hours in the lower sector.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] trades spare battery cells with [Player2] in exchange for drone blind-spot coordinates.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] hacks an automated turret and redirects its targeting laser onto [Player2].",
+      "phase": "day",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] splices into a darkened relay tower while [they] recharge [their] visor.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] follows a false thermal decoy planted by [Player2] and triggers a shock mine.",
+      "phase": "night",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] hijacks a midnight supply drone before [Player2] can lock onto its signal.",
+      "phase": "feast",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] detonate each other's overloaded power cores over the central cache.",
+      "phase": "feast",
+      "die": "3"
+    },
+    {
+      "text": "[Player1] cuts the power to the final sector, forcing [Player2] into the open.",
+      "phase": "finale",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] pins [Player2] inside the collapsing firewall and claims the sector.",
+      "phase": "finale",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] misreads the closing laser grid during the final rush and is eliminated.",
+      "phase": "finale",
+      "die": "1"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "hunger-games-simulator-events",
+  "version": "1.0.0",
+  "description": "Custom arena event JSON templates, schema, and URL share-pack encoder for Hunger Games Simulator.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/berger130706/hunger-games-simulator-events.git"
+  },
+  "homepage": "https://hungergamesimulator.org/custom",
+  "scripts": {
+    "validate": "node scripts/pack-url.mjs --validate-all",
+    "pack:starter": "node scripts/pack-url.mjs templates/starter-arena-pack.json",
+    "pack:cyberpunk": "node scripts/pack-url.mjs templates/sci-fi-cyberpunk-pack.json"
+  }
+}
