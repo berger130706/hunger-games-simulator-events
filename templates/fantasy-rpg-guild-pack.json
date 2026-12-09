@@ -1,0 +1,81 @@
+{
+  "name": "Fantasy RPG Guild Pack",
+  "description": "15 tabletop fantasy & dungeon-crawl events across all 5 arena phases for Hunger Games Simulator.",
+  "events": [
+    {
+      "text": "[Player1] loots an enchanted cloak from the supply altar and vanishes into the mist.",
+      "phase": "bloodbath",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] duel over a runed broadsword; [Player1] lands a critical hit and defeats [Player2].",
+      "phase": "bloodbath",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] opens an unmarked treasure chest at the starting circle—it turns out to be a mimic.",
+      "phase": "bloodbath",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] brews a stamina potion from glowing forest herbs and upgrades [their] gear.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] forms a temporary adventuring party with [Player2] to clear a ruined watchtower.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] triggers a fire-rune ward along the narrow bridge and catches [Player2] in the blast.",
+      "phase": "day",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] attempts to tame a wild wyvern alone and rolls a critical failure.",
+      "phase": "day",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] casts a silence barrier around [their] camp and meditates until dawn.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] scouts [Player2]'s lantern light from the treetops and steals a healing scroll unseen.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] ambushes [Player2] under a blood moon with a frost-tipped arrow.",
+      "phase": "night",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] teleports into the central shrine during the feast, grabs a phoenix feather, and blinks out.",
+      "phase": "feast",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] cast unstable lightning spells at the exact same moment; neither survives the backlash.",
+      "phase": "feast",
+      "die": "3"
+    },
+    {
+      "text": "[Player1] shatters [Player2]'s mana shield at the feast and claims the mythic artifact.",
+      "phase": "feast",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] and [Player2] draw their blades in the obsidian colosseum as ancient wards seal the exit.",
+      "phase": "finale",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] unleashes [their] final arcane burst, overwhelming [Player2] to claim the crown.",
+      "phase": "finale",
+      "die": "2"
+    }
+  ]
+}

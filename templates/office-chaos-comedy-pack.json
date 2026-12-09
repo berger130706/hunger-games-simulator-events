@@ -1,0 +1,81 @@
+{
+  "name": "Office Chaos Comedy Pack",
+  "description": "15 lighthearted workplace & friend-group comedy events for streams, classrooms, and Discord nights.",
+  "events": [
+    {
+      "text": "[Player1] sprints past everyone to claim the only working ergonomic chair and a full pot of coffee.",
+      "phase": "bloodbath",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] schedules a mandatory 7 AM sync with [Player2]; [Player2] immediately resigns from the arena.",
+      "phase": "bloodbath",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] replies-all to the entire arena mailing list and is swiftly removed by IT.",
+      "phase": "bloodbath",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] sets [their] status to 'In a Focus Block' and hides in an empty conference room.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] bond over complaining about the broken printer and form a quiet alliance.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] assigns an urgent Friday-afternoon slide deck to [Player2], knocking [them] out of contention.",
+      "phase": "day",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] accidentally unplugs the main Wi-Fi router while charging [their] phone and gets eliminated.",
+      "phase": "day",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] raids the breakroom fridge for labeled snacks and slips back into the shadows.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] catches [Player2] rehearsing a fake sick-day excuse and agrees to stay quiet for now.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] pushes an untested hotfix straight to production, taking [Player2]'s entire camp offline.",
+      "phase": "night",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] spots free pizza at the central feast, grabs three slices, and vanishes before anyone asks for favors.",
+      "phase": "feast",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] get trapped in an endless 'per my last email' debate until both time out.",
+      "phase": "feast",
+      "die": "3"
+    },
+    {
+      "text": "[Player1] outbids [Player2] for the last quiet desk with a window view and sends [them] packing.",
+      "phase": "feast",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] and [Player2] stare each other down across the boardroom table with one slide left in the deck.",
+      "phase": "finale",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] closes the meeting five minutes early, winning the room and eliminating [Player2].",
+      "phase": "finale",
+      "die": "2"
+    }
+  ]
+}

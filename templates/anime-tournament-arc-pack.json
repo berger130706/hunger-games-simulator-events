@@ -1,0 +1,81 @@
+{
+  "name": "Anime Tournament Arc Pack",
+  "description": "15 shonen-style tournament arc tropes, power-ups, and dramatic rivalries for Hunger Games Simulator.",
+  "events": [
+    {
+      "text": "[Player1] drops [their] weighted training gear at the starting bell and bursts ahead at blinding speed.",
+      "phase": "bloodbath",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] counters [Player2]'s opening rush with a textbook parry and rings [them] out.",
+      "phase": "bloodbath",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] spends too long explaining [their] secret technique at the start and gets knocked out cold.",
+      "phase": "bloodbath",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] completes a sudden five-minute training montage by a waterfall and unlocks a new stance.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] trade respectful nods after a brief spar and agree to settle the score in the finals.",
+      "phase": "day",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] reads [Player2]'s signature move through sheer battle instinct and lands a decisive finisher.",
+      "phase": "day",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] overcharges [their] aura beyond 100% and collapses from exhaustion.",
+      "phase": "day",
+      "die": "1"
+    },
+    {
+      "text": "[Player1] stands dramatically on a cliff edge in the moonlight, thinking about [their] rivals.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] shares grilled fish by the campfire with [Player2] during a rare filler episode.",
+      "phase": "night",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] intercepts [Player2]'s midnight ambush without even turning around.",
+      "phase": "night",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] dashes through the central arena during the feast, grabs a legendary headband, and leaps away.",
+      "phase": "feast",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] and [Player2] collide in a double cross-counter that levels the clearing—both go down.",
+      "phase": "feast",
+      "die": "3"
+    },
+    {
+      "text": "[Player1] breaks through [their] limit during the feast and defeats [Player2] in a flash of light.",
+      "phase": "feast",
+      "die": "2"
+    },
+    {
+      "text": "[Player1] and [Player2] power up as the theme music kicks in for the final clash.",
+      "phase": "finale",
+      "die": "0"
+    },
+    {
+      "text": "[Player1] wins the final beam struggle against [Player2] and stands alone as tournament champion.",
+      "phase": "finale",
+      "die": "2"
+    }
+  ]
+}

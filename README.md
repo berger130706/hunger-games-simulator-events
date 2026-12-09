@@ -7,6 +7,9 @@ Reusable JSON custom-event templates, validation schema, and `?pack=` share-link
 - `schema/custom-event.schema.json` — JSON Schema for authoring custom event packs compatible with `/custom`.
 - `templates/starter-arena-pack.json` — 15 survival arena events balanced across all 5 phases (`bloodbath`, `day`, `night`, `feast`, `finale`).
 - `templates/sci-fi-cyberpunk-pack.json` — 12 sci-fi grid events ready for themed runs.
+- `templates/fantasy-rpg-guild-pack.json` — 15 tabletop fantasy & dungeon-crawl events for RPG/D&D groups.
+- `templates/office-chaos-comedy-pack.json` — 15 lighthearted workplace & friend-group comedy events for streams and Discord nights.
+- `templates/anime-tournament-arc-pack.json` — 15 shonen tournament-arc tropes, power-ups, and dramatic rivalries.
 - `examples/engine-event-example.json` — Reference example of the internal engine `EventDef` format (`%0`/`%1` slots, attribute requirements, and outcome weights).
 - `scripts/pack-url.mjs` & `scripts/pack-url.py` — Zero-dependency scripts that validate any template JSON and encode it into a direct `https://hungergamesimulator.org/custom?pack=...` import URL.
 
